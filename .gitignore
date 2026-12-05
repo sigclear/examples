@@ -1,10 +1,8 @@
 # Local/private state and operating-system metadata
-.DS_Store
 *.swp
 *.swo
 *~
 .#*
-private/
 .env
 .env.*
 *.license
@@ -17,44 +15,13 @@ private/
 __pycache__/
 *.py[cod]
 .venv/
-.sconsign*
 *.o
 *.os
 *.so
 *.deb
 *.rpm
+.sigclear/
+.sgrun-*
 build.log
 library-resolution.log
 
-# Development Toolchain: signal QC build outputs
-/development-toolchain/signal-qc/sgdemo-*
-/development-toolchain/signal-qc/demoqc.h
-/development-toolchain/signal-qc/libdemoqc/*.h
-/development-toolchain/signal-qc/*.1
-/development-toolchain/signal-qc/*.sg
-/development-toolchain/signal-qc/sigclear-example-pkg/
-/development-toolchain/signal-qc/.sigclear/
-/development-toolchain/signal-qc/**/.sgrun-lock-*
-/development-toolchain/signal-qc/build/
-
-# Document Automation: report and journal outputs
-/document-automation/internal-report-and-journal/*.pdf
-/document-automation/internal-report-and-journal/*.ltx
-/document-automation/internal-report-and-journal/build/
-/document-automation/internal-report-and-journal/.sigclear/
-/document-automation/internal-report-and-journal/**/.sgrun-lock-*
-
-# Workflow Automation: atmospheric fitting outputs
-/workflow-automation/air-pressure-fitting/.sigclear/
-/workflow-automation/air-pressure-fitting/**/.sgrun-lock-*
-/workflow-automation/air-pressure-fitting/build/
-/workflow-automation/air-pressure-fitting/data/
-/workflow-automation/air-pressure-fitting/fit-*.ps
-
-# Workflow Automation: external lunar records and generated outputs
-/workflow-automation/lunar-lpr-analysis/DATA/
-/workflow-automation/lunar-lpr-analysis/data/
-/workflow-automation/lunar-lpr-analysis/*.png
-/workflow-automation/lunar-lpr-analysis/build/
-/workflow-automation/lunar-lpr-analysis/.sigclear/
-/workflow-automation/lunar-lpr-analysis/**/.sgrun-lock-*
