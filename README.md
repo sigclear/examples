@@ -16,4 +16,10 @@ import data, transform or fit it, and generate comparison plots from the same wo
 This example shows how `Process` and `Figure` connect data preparation, 
 numerical fitting and plotting in a simple Workflow Automation job.
 
+## Development Toolchain examples
+
+1. [Demo package with programs and library](development-toolchain/signal-qc/) 
+
+This example shows how to use Development Toolchain to build a 
+package with C programs and library.
 
