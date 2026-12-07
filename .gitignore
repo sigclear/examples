@@ -24,4 +24,4 @@ __pycache__/
 .sgrun-*
 build.log
 library-resolution.log
-
+*.ltx

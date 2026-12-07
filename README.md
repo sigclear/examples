@@ -23,3 +23,9 @@ numerical fitting and plotting in a simple Workflow Automation job.
 This example shows how to use Development Toolchain to build a 
 package with C programs and library.
 
+## Document Automation examples
+
+1. [Report and paper from one source](document-automation/internal-report-and-journal/) 
+
+This example shows how to use Document Automation to maintain one source
+to build internal report and paper of different styles.

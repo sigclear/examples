@@ -1,0 +1,59 @@
+% Copyright (c) 2026 SIGCLEAR PTE. LTD.
+\begin{abstract}
+Five synthetic pressure readings illustrate a constant sensor offset.
+Each reading exceeds its reference by 0.20 bar. The example compares the
+readings and describes a simple offset correction.
+\end{abstract}
+
+\section{Objective}
+Check whether a constant offset explains the difference between measured and
+reference pressure. The values below are invented for this example; they are
+not measurements from a physical sensor.
+
+\section{Method}
+For each pressure point, calculate the error
+\begin{equation}
+  \Delta p = p_{\mathrm{reading}} - p_{\mathrm{reference}}.
+  \label{eq:error}
+\end{equation}
+All pressures are expressed in bar. Table~\ref{tab:readings} lists the five
+input pairs and their errors from Eq.~\ref{eq:error}.
+
+\begin{table}[ht]
+  \centering
+  \caption{Synthetic pressure readings and errors, in bar.}
+  \label{tab:readings}
+  \begin{tabular}{rrr}
+    \hline
+    Reference & Reading & Error \\
+    \hline
+    10.00 & 10.20 & 0.20 \\
+    15.00 & 15.20 & 0.20 \\
+    20.00 & 20.20 & 0.20 \\
+    25.00 & 25.20 & 0.20 \\
+    30.00 & 30.20 & 0.20 \\
+    \hline
+  \end{tabular}
+\end{table}
+
+\section{Synthetic example}
+
+Figure~\ref{fig:synth} shows how calibration removes the offset effect and reduces the errors. 
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{synth/synth.pdf}
+\caption{Errors before and after offset correction.}
+\label{fig:synth}
+\end{figure}
+
+\section{Results}
+The mean error is 0.20 bar. Subtracting 0.20 bar from each reading recovers
+the reference values exactly in this constructed dataset.
+
+\section{Conclusion}
+A constant offset explains these synthetic readings. Real calibration would
+also require repeated measurements, uncertainty estimates and independent
+validation across the intended operating range.
+
+
