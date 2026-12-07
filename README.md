@@ -16,6 +16,11 @@ import data, transform or fit it, and generate comparison plots from the same wo
 This example shows how `Process` and `Figure` connect data preparation, 
 numerical fitting and plotting in a simple Workflow Automation job.
 
+2. [Lunar Penetrating Radar (LPR) data analysis](workflow-automation/lunar-lpr-analysis/) 
+
+This example shows how to use Workflow Automation for complicated practical data analysis,
+including customized experimental argument and customized processing workflows.
+
 ## Development Toolchain examples
 
 1. [Demo package with programs and library](development-toolchain/signal-qc/) 
