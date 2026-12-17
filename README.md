@@ -28,6 +28,12 @@ including customized experimental argument and customized processing workflows.
 This example shows how to use Development Toolchain to build a 
 package with C programs and library.
 
+2. [Package Python and C code with selective licensing](development-toolchain/licensed-package/)
+
+Build a Python module, a customer-owned Python package, a C library and two
+Programs. Add product and feature checks, then use approved developer signing
+authority to issue customer licenses for the protected operations.
+
 ## Document Automation examples
 
 1. [Report and paper from one source](document-automation/internal-report-and-journal/) 

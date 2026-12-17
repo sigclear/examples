@@ -25,3 +25,9 @@ __pycache__/
 build.log
 library-resolution.log
 *.ltx
+*.1
+*.h
+*.sg
+*/build/*
+*/data/*
+
